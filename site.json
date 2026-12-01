@@ -32,6 +32,13 @@
         "name": "About"
       }
     },
+    "/work/": {
+      "title": "My work | Jonty Ali",
+      "description": "Index of some of Jonty Ali's public work, including simulations, art, games, writings and more.",
+      "llms": {
+        "name": "My work"
+      }
+    },
     "/projects/": {
       "title": "Projects | Jonty Ali",
       "description": "Jonty Ali's projects.",

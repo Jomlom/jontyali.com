@@ -45,81 +45,62 @@
 
   <!-- styles -->
   <link rel="stylesheet" href="../style.css">
-  <style>
-    @media (min-width: 901px) { .hero-panel { width: 60%; } }
-    .chat { width: 56rem; display: flex; flex-direction: column-reverse; gap: 1rem; height: min(32rem, calc(100vh - 26rem)); max-height: none; padding: 1.2rem; }
-    .day { align-self: center; font-size: 1.1rem; letter-spacing: 0.1em; text-transform: uppercase; color: var(--text-dim); }
-    .msg { display: flex; align-items: flex-end; gap: 0.8rem; animation: msg-in 0.35s ease-out both; animation-delay: calc(var(--i) * 0.2s + 0.3s); }
-    .pfp { width: 3rem; height: 3rem; flex: 0 0 3rem; border-radius: 50% !important; object-fit: cover; }
-    .bubble { position: relative; display: flex; align-items: flex-start; gap: 0.8rem; max-width: calc(100% - 4rem); padding: 0.8rem 1rem; background: rgba(156, 112, 255, 0.08); border: 1px solid var(--purple-border); }
-    .bubble::before { content: ''; position: absolute; left: -7px; bottom: 10px; border: 6px solid transparent; border-left: 0; border-right-color: var(--purple-border); }
-    .bubble p { margin-bottom: 0.4rem; font-size: 1.4rem; line-height: 1.5; color: var(--text); }
-    .bubble a { color: var(--purple); }
-    .bubble .icon { width: 2.4rem; height: 2.4rem; flex: 0 0 2.4rem; object-fit: contain; image-rendering: pixelated; }
-    .time { font-size: 1.1rem; color: var(--text-dim); }
-    @keyframes msg-in { from { opacity: 0; transform: translateY(10px); } }
-    @media (prefers-reduced-motion: reduce) { .msg { animation: none; } }
-  </style>
 </head>
 <body>
 
   <canvas id="bg-stars-canvas"></canvas>
 
-  <section class="hero">
-    <canvas id="hero-canvas"></canvas>
-    <div class="hero-panel">
-      <a class="panel-back" href="/">&larr; Jonty Ali</a>
-      <h1 class="panel-title">Log</h1>
-      <p class="panel-lead">I occasionally send a "log" when something interesting happens.</p>
+  <main class="page page-center">
+    <a class="panel-back" href="/">&larr; Jonty Ali</a>
+    <h1 class="panel-title">Log</h1>
+    <p class="panel-lead">I occasionally send a "log" when something interesting happens.</p>
 
-      <div class="panel-box panel-scroll chat">
-        <div class="msg" style="--i:3">
-          <img class="pfp" src="../images/profile-photo.webp" alt="Jonty">
-          <div class="bubble">
-            <div>
-              <p>I have almost finished totally overhauling my site. I really like how it looks now :). Check out the new <a href="/art/">art</a> page!</p>
-              <span class="time">27 Sep 2026</span>
-            </div>
+    <div class="chat">
+      <div class="entry">
+        <div class="bubble">
+          <span class="tag tag-public">Public</span>
+          <div>
+            <p>I have almost finished totally overhauling my site. I really like how it looks now :)</p>
+            <span class="time">27 Sep 2026</span>
           </div>
         </div>
-        <div class="day">September 2026</div>
-        <div class="msg" style="--i:2">
-          <img class="pfp" src="../images/profile-photo.webp" alt="Jonty">
-          <div class="bubble">
-            <img class="icon" src="eclipse.png" alt="">
-            <div>
-              <p>Yesterday's solar eclipse over the UK was great. Wrote up <a href="/writeups/eclipse/">some photos and a few anecdotes</a> from watching it, including the pinhole effect.</p>
-              <span class="time">13 Aug 2026</span>
-            </div>
-          </div>
-        </div>
-        <div class="day">August 2026</div>
-        <div class="msg" style="--i:1">
-          <img class="pfp" src="../images/profile-photo.webp" alt="Jonty">
-          <div class="bubble">
-            <img class="icon" src="imperial.png" alt="">
-            <div>
-              <p>Finished my two weeks of maths summer school at Imperial College London. Covered two modules, read about the stuff I studied <a href="/writeups/imperial/">here</a>.</p>
-              <span class="time">12 Jul 2026</span>
-            </div>
-          </div>
-        </div>
-        <div class="day">July 2026</div>
-        <div class="msg" style="--i:0">
-          <img class="pfp" src="../images/profile-photo.webp" alt="Jonty">
-          <div class="bubble">
-            <div>
-              <p>Added this new feature to my site! I can now log any cool things I do here as a small ledger of my progress or achievements.</p>
-              <span class="time">21 Jun 2026</span>
-            </div>
-          </div>
-        </div>
-        <div class="day">June 2026</div>
       </div>
+      <div class="month">September 2026</div>
+      <div class="entry">
+        <div class="bubble">
+          <span class="tag tag-public">Public</span>
+          <img class="icon" src="eclipse.png" alt="">
+          <div>
+            <p>Yesterday's solar eclipse over the UK was great. Wrote up <a href="/writeups/eclipse/">some photos and a few anecdotes</a> from watching it, including the pinhole effect.</p>
+            <span class="time">13 Aug 2026</span>
+          </div>
+        </div>
+      </div>
+      <div class="month">August 2026</div>
+      <div class="entry">
+        <div class="bubble">
+          <span class="tag tag-public">Public</span>
+          <img class="icon" src="imperial.png" alt="">
+          <div>
+            <p>Finished my two weeks of maths summer school at Imperial College London. Covered two modules, read about the stuff I studied <a href="/writeups/imperial/">here</a>.</p>
+            <span class="time">12 Jul 2026</span>
+          </div>
+        </div>
+      </div>
+      <div class="month">July 2026</div>
+      <div class="entry">
+        <div class="bubble">
+          <span class="tag tag-public">Public</span>
+          <div>
+            <p>Added this new feature to my site! I can now log any cool things I do here as a small ledger of my progress or achievements.</p>
+            <span class="time">21 Jun 2026</span>
+          </div>
+        </div>
+      </div>
+      <div class="month">June 2026</div>
     </div>
-  </section>
+  </main>
 
-  <script src="../hero-sim.js"></script>
   <script src="../bg-stars.js"></script>
 
 </body>

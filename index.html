@@ -48,70 +48,21 @@
 <!-- styles -->
 <link rel="stylesheet" href="style.css">
 <style>
-#hero-canvas,#bg-stars-canvas{filter:none;transform:none}
-body{
-  -webkit-user-select:none;-moz-user-select:none;-ms-user-select:none;user-select:none;
-}
-
-.avatar{
-  width:clamp(9rem,19vh,17rem);height:clamp(9rem,19vh,17rem);margin-bottom:clamp(1rem,2.2vh,2rem);perspective:800px;outline:none;
-}
-.avatar-inner{
-  position:relative;width:100%;height:100%;
-  transform-style:preserve-3d;transition:transform 0.6s ease;
-}
-.avatar:hover .avatar-inner,.avatar:focus-visible .avatar-inner{transform:rotateY(180deg)}
-.avatar img{
-  position:absolute;inset:0;width:100%;height:100%;
-  object-fit:cover;border-radius:50% !important;
-  border:1px solid var(--purple-border);backface-visibility:hidden;
-}
-.avatar .avatar-front{image-rendering:pixelated}
-.avatar .avatar-back{transform:rotateY(180deg)}
-
-.hero-panel .hero-name{
-  font-family:var(--font-ui);font-size:3rem;line-height:0.9;color:#ffffff;
-  letter-spacing:0.02em;margin-bottom:1.2rem;
-  text-shadow:var(--glow-white);
-  white-space:nowrap;
-}
-.hero-name.typing::after{content:'|';margin-left:0.02em}
-.hero-handle{
-  font-size:1.3rem;color:var(--text-dim);margin-bottom:1.4rem;letter-spacing:0.03em;
-}
-.hero-tag{
-  font-family:var(--font-mono);font-size:1.5rem;color:var(--text-muted);
-  margin-bottom:2rem;letter-spacing:0.03em;max-width:min(44rem,100%);text-wrap:balance;
-}
-
-.hero-menu{
-  display:flex;flex-direction:column;align-items:stretch;width:26rem;max-width:100%;
-  border:1px solid var(--purple-border);background:rgba(0,0,0,0.55);backdrop-filter:blur(6px);
-}
-.hero-menu a{
-  display:flex;justify-content:space-between;align-items:center;
-  padding:clamp(0.4rem,1.1vh,0.7rem) 1.2rem;border-top:1px solid var(--border);
-  font-size:1.5rem;line-height:1.2;color:var(--text);text-decoration:none;
-}
-.hero-menu a:first-child{border-top:0}
-.hero-menu a::after{content:'→';color:var(--text-dim)}
-.hero-menu a[target="_blank"]::after{content:'↗'}
-.hero-menu a:hover,.hero-menu a:focus-visible{background:var(--purple-glow);color:var(--purple);outline:none}
-.hero-menu a:hover::after,.hero-menu a:focus-visible::after{color:var(--purple)}
-
-.hero-links{
-  display:flex;align-items:center;gap:1.6rem;margin-top:clamp(1.8rem,4.5vh,3.5rem);
-}
-.hero-links span{font-size:1.2rem;color:var(--text-dim);letter-spacing:0.05em}
-.hero-links img{display:block;width:2.4rem;height:2.4rem;opacity:0.85;transition:opacity 0.2s,transform 0.2s}
-.hero-links a:hover img,.hero-links a:focus-visible img{opacity:1;transform:translateY(-2px)}
-
+.home{display:grid;grid-template-columns:minmax(0,480px) minmax(0,360px);justify-content:center;align-content:center;gap:3rem;width:100%;min-height:100svh;padding:2rem 1.5rem}
+.home-main{display:flex;flex-direction:column;align-items:center;text-align:center}
+.home .log-preview{contain:size;margin:2.5rem 0}
+.galaxy{display:block;width:192px;height:192px;margin:2rem 0;image-rendering:pixelated;transform:translateX(3.125%)}
+.home-bottom{display:flex;flex-direction:column;align-items:center}
+.hero-name{font-size:3rem;line-height:1.2}
+.hero-handle{font-size:1.1rem;color:var(--text-dim)}
+.hero-tag{margin-bottom:1.6rem;color:var(--text-muted);text-wrap:balance}
+.hero-menu{display:flex;flex-wrap:wrap;justify-content:center;gap:0.6rem 1.8rem}
+.hero-links{display:flex;align-items:center;gap:1.6rem;margin-top:2rem}
+.hero-links span{font-size:1.1rem;color:var(--text-dim)}
+.hero-links img{display:block;width:2.2rem;height:2.2rem}
 @media (max-width:900px){
-  .hero-panel .hero-name{font-size:clamp(2.2rem,11vw,4rem);white-space:nowrap;margin-bottom:0.3rem}
-  .hero-tag{font-size:1.2rem;margin-bottom:1.4rem}
-  .avatar{width:11rem;height:11rem;margin-bottom:1.2rem}
-  .hero-menu{width:100%}
-  .hero-links{margin-top:1.5rem}
+  .home{grid-template-columns:minmax(0,480px);gap:3rem;padding-top:5rem}
+  .home .log-preview{contain:none;height:24rem;margin:0}
 }
 </style>
 </head>
@@ -120,53 +71,37 @@ body{
 <canvas id="bg-stars-canvas"></canvas>
 
 <!-- page content -->
-<section class="hero">
-  <canvas id="hero-canvas"></canvas>
-  <div class="hero-panel">
-    <div class="avatar" tabindex="0">
-      <div class="avatar-inner">
-        <img class="avatar-front" src="images/profile-pixel.png" alt="Pixel art galaxy">
-        <img class="avatar-back" src="images/profile-photo.webp" alt="Jonty Ali">
+<main class="home">
+  <div class="home-main">
+    <header>
+      <h1 class="hero-name">Jonty Ali</h1>
+      <p class="hero-handle">aka "Jomlom" · he/him</p>
+    </header>
+    <img class="galaxy" src="images/profile-pixel-transparent.gif" alt="Pixel art galaxy">
+    <div class="home-bottom">
+      <div class="hero-tag">I do lots of stuff! Including maths, physics, programming, games, art and puzzles.</div>
+      <nav class="hero-menu">
+        <a href="about/">About</a>
+        <a href="work/">My work</a>
+        <a href="contact/">Contact</a>
+      </nav>
+      <div class="hero-links">
+        <span>Find me:</span>
+        <a href="https://github.com/Jomlom" target="_blank" rel="noopener me" title="GitHub"><img src="images/links/github.svg" alt="GitHub"></a>
+        <a href="https://modrinth.com/user/Jomlom" target="_blank" rel="noopener me" title="Modrinth"><img src="images/links/modrinth.svg" alt="Modrinth"></a>
+        <a href="https://www.linkedin.com/in/jonty-ali-722b8926a/" target="_blank" rel="noopener me" title="LinkedIn"><img src="images/links/linkedin.svg" alt="LinkedIn"></a>
+        <a href="https://www.instagram.com/joontyy/" target="_blank" rel="noopener me" title="Instagram"><img src="images/links/instagram.svg" alt="Instagram"></a>
+        <a href="https://ko-fi.com/jontyali" target="_blank" rel="noopener me" title="Ko-fi"><img src="images/links/kofi.svg" alt="Ko-fi"></a>
       </div>
     </div>
-    <h1 class="hero-name">JONTY ALI</h1>
-    <p class="hero-handle">aka "Jomlom" · he/him</p>
-    <div class="hero-tag">I do lots of stuff! Including maths, physics, programming, games, art and puzzles.</div>
-    <nav class="hero-menu">
-      <a href="about/">About</a>
-      <a href="projects/">Projects</a>
-      <a href="/puzzles/" target="_blank" rel="noopener">Puzzles</a>
-      <a href="art/">Art</a>
-      <a href="writeups/">Writeups</a>
-      <a href="log/">Log</a>
-      <a href="contact/">Contact</a>
-    </nav>
-    <div class="hero-links">
-      <span>Find me:</span>
-      <a href="https://github.com/Jomlom" target="_blank" rel="noopener me" title="GitHub"><img src="images/links/github.svg" alt="GitHub"></a>
-      <a href="https://modrinth.com/user/Jomlom" target="_blank" rel="noopener me" title="Modrinth"><img src="images/links/modrinth.svg" alt="Modrinth"></a>
-      <a href="https://www.linkedin.com/in/jonty-ali-722b8926a/" target="_blank" rel="noopener me" title="LinkedIn"><img src="images/links/linkedin.svg" alt="LinkedIn"></a>
-      <a href="https://www.instagram.com/joontyy/" target="_blank" rel="noopener me" title="Instagram"><img src="images/links/instagram.svg" alt="Instagram"></a>
-      <a href="https://ko-fi.com/jontyali" target="_blank" rel="noopener me" title="Ko-fi"><img src="images/links/kofi.svg" alt="Ko-fi"></a>
-    </div>
   </div>
+  <section class="log-preview">
+    <h2><a href="log/">Log</a></h2>
+    <div class="log-preview-list" tabindex="0"></div>
+  </section>
+</main>
 
-</section>
-
-<!-- type out name on load -->
-<script>
-const heading = document.querySelector('.hero-name')
-const text = heading.textContent
-let i = 0
-heading.classList.add('typing')
-heading.textContent = ''
-setTimeout(function step(){
-  heading.textContent = text.slice(0, ++i)
-  if(i < text.length) setTimeout(step, 20)
-  else heading.classList.remove('typing')
-}, 300)
-</script>
-<script src="hero-sim.js"></script>
 <script src="bg-stars.js"></script>
+<script src="log-preview.js"></script>
 </body>
 </html>

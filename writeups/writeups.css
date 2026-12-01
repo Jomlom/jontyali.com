@@ -39,7 +39,6 @@
   align-items: flex-start;
   gap: 0.6rem;
 }
-.wr-article-hero:has(.card-icon) .wr-pdf { margin-left: 0; }
 .wr-article-hero:has(.card-icon) .wr-read::before { content: none; }
 
 /* optional pdf link at end of meta row */
@@ -52,13 +51,13 @@
   letter-spacing: 0.06em;
   text-transform: uppercase;
   padding: 0.65rem 1.3rem;
-  border: 1px solid var(--purple-border);
-  color: var(--purple);
+  border: 1px solid var(--border);
+  color: var(--accent);
   text-decoration: none;
   background: transparent;
   transition: background 0.15s, border-color 0.15s;
 }
-.wr-pdf:hover { background: var(--purple-glow); border-color: rgba(156,112,255,0.4); }
+.wr-pdf:hover { background: var(--hover); border-color: var(--text-dim); }
 
 .wr-article-hero .card-icon {
   display: block;
@@ -91,13 +90,13 @@
 .wr-article-body h3 { font-size: 1.6rem; margin: 2.6rem 0 1.1rem; }
 .wr-article-lead a,
 .wr-article-body a {
-  color: var(--purple);
+  color: var(--accent);
   text-decoration: underline;
-  text-decoration-color: var(--purple-border);
+  text-decoration-color: var(--border);
   text-underline-offset: 0.15em;
 }
 .wr-article-lead a:hover,
-.wr-article-body a:hover { color: #b388ff; text-decoration-color: currentColor; }
+.wr-article-body a:hover { color: var(--text); text-decoration-color: currentColor; }
 
 .wr-media-row {
   display: flex;
@@ -152,7 +151,7 @@
   overflow-x: auto;
 }
 .wr-math .eq { font-size: 1.5rem; color: var(--text); letter-spacing: 0.01em; }
-.wr-math .eq i { font-style: italic; color: var(--purple); }
+.wr-math .eq i { font-style: italic; color: var(--accent); }
 .wr-math .n {
   display: block;
   margin-top: 0.7rem;
@@ -162,7 +161,7 @@
 }
 
 .wr-fig {
-  border: 1px solid var(--purple-border);
+  border: 1px solid var(--border);
   background: var(--bg2);
   padding: 1rem;
   margin: 1.8rem 0 0.6rem;
@@ -195,21 +194,21 @@
   gap: 0.6rem;
 }
 .wr-fig-controls input[type=range] {
-  accent-color: var(--purple);
+  accent-color: var(--accent);
   width: 10rem;
 }
-.wr-fig-controls .val { color: var(--purple); min-width: 2.6rem; display: inline-block; }
+.wr-fig-controls .val { color: var(--accent); min-width: 2.6rem; display: inline-block; }
 .wr-fig-btn {
   font-size: 1.1rem;
   letter-spacing: 0.05em;
   text-transform: uppercase;
   padding: 0.35rem 0.9rem;
-  border: 1px solid var(--purple-border);
-  color: var(--purple);
+  border: 1px solid var(--border);
+  color: var(--accent);
   background: transparent;
 }
-.wr-fig-btn:hover { background: var(--purple-glow); }
-.wr-fig-btn.active { background: var(--purple); color: #000; }
+.wr-fig-btn:hover { background: var(--hover); }
+.wr-fig-btn.active { background: var(--accent); color: #000; }
 .wr-fig-caption {
   font-size: 1.05rem;
   color: var(--text-dim);

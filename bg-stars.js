@@ -12,7 +12,7 @@
   const REF_PIXELS = 3840 * 2160
   let active = NSTARS
 
-  // scale star density and blur to screen size
+  // scale star density to screen size
   function resize() {
     canvas.width = window.innerWidth
     canvas.height = window.innerHeight
@@ -20,7 +20,6 @@
     const area = canvas.width * canvas.height * dpr * dpr
     const scale = Math.min(1, Math.max(0.3, Math.sqrt(area / REF_PIXELS)))
     active = Math.round(NSTARS * scale)
-    document.documentElement.style.setProperty('--bg-blur', (2 * scale).toFixed(2) + 'px')
   }
   resize()
   window.addEventListener('resize', resize)
@@ -48,13 +47,10 @@
   }
   genStars()
 
-  // re-randomise on reset button
-  window.addEventListener('heroReset', genStars)
-
-  // rotation on pages without hero-sim
-  const AUTO_ROT_X = 0.25
-  let autoRotY = -0.75
-  const AUTO_ROT_SPEED = 0.00006
+  // slow rotation
+  const ROT_X = 0.25
+  const ROT_SPEED = 0.00006
+  let rotY = -0.75
 
   let frame = 0
 
@@ -64,32 +60,15 @@
     const w = canvas.width, h = canvas.height
     const px = Math.max(Math.min(w, h) / 1080, 0.9)
 
-    // hero-sim sizes canvas to hero section width x height
-    const heroCanvas = document.getElementById('hero-canvas')
-    const heroAsp = heroCanvas ? (heroCanvas.width / heroCanvas.height) : Math.max(w / h, 1.3)
+    rotY += ROT_SPEED
 
-    // read camera from hero-sim
-    let rotX, rotY
-    if (window._heroSim) {
-      rotX = window._heroSim.rotX
-      rotY = window._heroSim.rotY
-    } else {
-      // when no hero sim, rotate slowly on own
-      autoRotY += AUTO_ROT_SPEED
-      rotX = AUTO_ROT_X
-      rotY = autoRotY
-    }
-
-    // fade stars out/in together with the hero galaxy while it resets
-    const sfAlpha = (window._heroSim && typeof window._heroSim.fadeAlpha === 'number') ? window._heroSim.fadeAlpha : 1
-
-    // projection with same fov as hero-sim
+    // perspective projection
     const fov = Math.PI / 3.2
-    const asp = heroAsp
+    const asp = Math.max(w / h, 1.3)
     const f = 1 / Math.tan(fov / 2)
 
     // rotation matrix components
-    const cx = Math.cos(rotX), sx = Math.sin(rotX)
+    const cx = Math.cos(ROT_X), sx = Math.sin(ROT_X)
     const cy = Math.cos(rotY), sy = Math.sin(rotY)
 
     ctx.clearRect(0, 0, w, h)
@@ -113,7 +92,7 @@
 
       // twinkle
       const tw = 1 + 0.28 * Math.sin(frame * props[s*4+2] + props[s*4+3])
-      const op = props[s*4+1] * tw * sfAlpha
+      const op = props[s*4+1] * tw
       const sz = props[s*4] * px
 
       // convert ndc to canvas pixels
@@ -142,18 +121,6 @@
   controls.className = 'sim-controls'
   document.body.appendChild(controls)
 
-  if (document.getElementById('hero-canvas')) {
-    const resetBtn = document.createElement('button')
-    resetBtn.id = 'sim-reset'
-    resetBtn.className = 'sim-pause'
-    resetBtn.setAttribute('aria-label', 'reset galaxy simulation')
-    resetBtn.innerHTML = '<span class="sim-icon sim-icon-reset"></span>'
-    resetBtn.addEventListener('click', () => {
-      window.dispatchEvent(new Event('heroResetRequest'))
-    })
-    controls.appendChild(resetBtn)
-  }
-
   const pauseBtn = document.createElement('button')
   pauseBtn.id = 'sim-pause'
   pauseBtn.className = 'sim-pause'
@@ -169,7 +136,6 @@
     localStorage.setItem(PAUSE_KEY, paused)
     setPauseIcon()
     if (!paused) tick()
-    window.dispatchEvent(new CustomEvent('simPauseToggle', { detail: { paused } }))
   })
 
   if (HTMLScriptElement.supports && HTMLScriptElement.supports('speculationrules')) {

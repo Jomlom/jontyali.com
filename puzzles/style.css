@@ -66,12 +66,11 @@ body {
   width:112px; height:112px; object-fit:fill; padding:0; margin:0;
   image-rendering:pixelated; image-rendering:crisp-edges; display:block;
 }
-.art.placeholder, .art.placeholder2 {
+.art.placeholder {
   display:flex; align-items:center; justify-content:center;
 }
 .art.placeholder { opacity:.3; }
 .art.placeholder span { font-size:60px; filter:grayscale(1); }
-.art.placeholder2 span { font-size:60px; }
 
 .card-text { flex:1; min-width:0; }
 .card-name-row { display:flex; align-items:baseline; gap:12px; margin:0 0 2px; }
@@ -103,7 +102,6 @@ body {
 .puzzle-hero { display:flex; align-items:center; gap:18px; margin-bottom:30px; }
 .puzzle-hero .art { width:172px; height:172px; border-radius:0; background:none; }
 .puzzle-hero .art img { width:172px; height:172px; object-fit:fill; padding:0; margin:0; }
-.puzzle-hero .art.placeholder2 span { font-size:104px; }
 .puzzle-hero h1 { font-size:30px; font-weight:700; margin:0; letter-spacing:-0.01em; }
 .puzzle-hero .num { font-size:15px; color:var(--faint); font-weight:600; letter-spacing:.06em; }
 .puzzle-hero .attempts { display:block; margin-top:6px; font-size:13px; color:var(--faint); font-variant-numeric:tabular-nums; }

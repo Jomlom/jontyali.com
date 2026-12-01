@@ -8,6 +8,7 @@ Email: contact@jontyali.com
 
 - [Home](https://jontyali.com/): Jonty Ali ("Jomlom") is a mathematician, physicist, programmer and artist, currently an undergraduate at Durham University.
 - [About](https://jontyali.com/about/): Autobiographical page about Jonty Ali, still to be written.
+- [My work](https://jontyali.com/work/): Index of some of Jonty Ali's public work, including simulations, art, games, writings and more.
 - [Projects](https://jontyali.com/projects/): Jonty Ali's projects.
 - [Puzzles](https://jontyali.com/puzzles/): A few original interview-style problem-solving questions or puzzles by Jonty Ali.
 - [Art](https://jontyali.com/art/): Jonty Ali's art.
