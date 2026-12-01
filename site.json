@@ -1,18 +1,134 @@
 {
+  "url": "https://jontyali.com",
   "image": "https://jontyali.com/favicon.png",
+  "llms_summary": "Jonty Ali (\"Jomlom\") is a mathematician, physicist, programmer and artist, currently an undergraduate at Durham University.",
   "person": {
     "@type": "Person",
     "name": "Jonty Ali",
     "url": "https://jontyali.com",
     "email": "mailto:contact@jontyali.com",
-    "jobTitle": "Maths and Physics Student",
-    "description": "Jonty Ali is a maths and physics student at Durham who builds simulations, games and mods, writes puzzles and makes art.",
-    "sameAs": [
-      "https://github.com/Jomlom",
-      "https://modrinth.com/user/Jomlom",
-      "https://www.linkedin.com/in/jonty-ali-722b8926a/",
-      "https://www.instagram.com/joontyy/",
-      "https://ko-fi.com/jontyali"
-    ]
+    "jobTitle": "Maths and Physics Student"
+  },
+  "profiles": {
+    "GitHub": "https://github.com/Jomlom",
+    "Modrinth": "https://modrinth.com/user/Jomlom",
+    "LinkedIn": "https://www.linkedin.com/in/jonty-ali-722b8926a/",
+    "Instagram": "https://www.instagram.com/joontyy/",
+    "Ko-fi": "https://ko-fi.com/jontyali"
+  },
+  "pages": {
+    "/": {
+      "title": "Jonty Ali",
+      "description": "Jonty Ali (\"Jomlom\") is a mathematician, physicist, programmer and artist, currently an undergraduate at Durham University.",
+      "preview": "Studying maths and physics, and doing whatever else I find fun: simulations, games, mods, puzzles, art.",
+      "llms": {
+        "name": "Home"
+      }
+    },
+    "/about/": {
+      "title": "About | Jonty Ali",
+      "description": "Autobiographical page about Jonty Ali, still to be written.",
+      "llms": {
+        "name": "About"
+      }
+    },
+    "/projects/": {
+      "title": "Projects | Jonty Ali",
+      "description": "Jonty Ali's projects.",
+      "llms": {
+        "name": "Projects"
+      }
+    },
+    "/puzzles/": {
+      "title": "Puzzles by Jonty Ali",
+      "description": "A few original interview-style problem-solving questions or puzzles by Jonty Ali.",
+      "llms": {
+        "name": "Puzzles"
+      }
+    },
+    "/art/": {
+      "title": "Art | Jonty Ali",
+      "description": "Jonty Ali's art.",
+      "llms": {
+        "name": "Art"
+      }
+    },
+    "/writeups/": {
+      "title": "Writeups | Jonty Ali",
+      "description": "Jonty Ali's writeups.",
+      "llms": {
+        "name": "Writeups"
+      }
+    },
+    "/log/": {
+      "title": "Log | Jonty Ali",
+      "description": "Jonty Ali's log.",
+      "llms": {
+        "name": "Log"
+      }
+    },
+    "/contact/": {
+      "title": "Contact | Jonty Ali",
+      "description": "Contact Jonty Ali.",
+      "llms": {
+        "name": "Contact"
+      }
+    },
+    "/projects/nbody/": {
+      "title": "N-Body Gravity Sim | Jonty Ali",
+      "description": "Jonty Ali's N-Body Gravity Simulator, a simple discrete-time simulation of bodies under Newtonian gravity. Remastered from an old project to run in the browser.",
+      "llms": {
+        "name": "N-Body Gravity Sim"
+      }
+    },
+    "/projects/mcmods/": {
+      "title": "Minecraft Mods | Jonty Ali",
+      "description": "Jonty Ali's collection of Minecraft mods, written in Java and maintained for fun under the alias \"Jomlom\".",
+      "llms": {
+        "name": "Minecraft Mods"
+      }
+    },
+    "/projects/chess/": {
+      "title": "Chess Platform & Engine | Jonty Ali",
+      "description": "Jonty Ali's chess platform and engine, a WIP project used as a vessel to learn C++.",
+      "llms": {
+        "name": "Chess Platform & Engine"
+      }
+    },
+    "/projects/itm/": {
+      "title": "Into The Maze | Jonty Ali",
+      "description": "Into The Maze, the indie game Jonty Ali and a friend are building for fun in Godot. Progress is on and off, but a playable demo is planned.",
+      "llms": {
+        "name": "Into The Maze"
+      }
+    },
+    "/projects/site/": {
+      "title": "This Website | Jonty Ali",
+      "description": "Jonty Ali's personal site for showing off the things he makes.",
+      "llms": {
+        "name": "This Website"
+      }
+    },
+    "/projects/puzzles/": {
+      "title": "Puzzles | Jonty Ali",
+      "description": "Another site by Jonty Ali, offering some original interview-style problem-solving questions or puzzles.",
+      "llms": {
+        "name": "Puzzles"
+      }
+    },
+    "/writeups/eclipse/": {
+      "title": "UK's 2026 Solar Eclipse & the Pinhole Effect | Jonty Ali",
+      "description": "Jonty Ali's notes and anecdotes on the solar eclipse.",
+      "llms": {
+        "name": "UK's 2026 Solar Eclipse & the Pinhole Effect"
+      }
+    },
+    "/writeups/imperial/": {
+      "title": "Time Series and Systematic Trading | Jonty Ali",
+      "description": "Jonty Ali's notes on two Imperial summer-school modules: modern time series analysis and systematic trading, with key equations and some interactive figures.",
+      "llms": {
+        "name": "Time Series and Systematic Trading"
+      }
+    }
   }
 }

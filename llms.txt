@@ -1,27 +1,30 @@
 # Jonty Ali
 
-> Jonty Ali ("Jomlom") studies maths and physics at Durham University and builds simulations, games and mods, writes puzzles and makes art. This is his personal site.
+> Jonty Ali ("Jomlom") is a mathematician, physicist, programmer and artist, currently an undergraduate at Durham University.
 
 Email: contact@jontyali.com
 
 ## Pages
 
-- [About](https://jontyali.com/about/): who he is
-- [Projects](https://jontyali.com/projects/): everything he has built, live, in progress and ideas
-- [Puzzles](https://jontyali.com/puzzles/): original logic and problem solving puzzles
-- [Art](https://jontyali.com/art/): pixel art and paintings
-- [Writeups](https://jontyali.com/writeups/): longer notes and articles
-- [Log](https://jontyali.com/log/): occasional updates when something interesting happens
-- [Contact](https://jontyali.com/contact/): email and profiles
+- [Home](https://jontyali.com/): Jonty Ali ("Jomlom") is a mathematician, physicist, programmer and artist, currently an undergraduate at Durham University.
+- [About](https://jontyali.com/about/): Autobiographical page about Jonty Ali, still to be written.
+- [Projects](https://jontyali.com/projects/): Jonty Ali's projects.
+- [Puzzles](https://jontyali.com/puzzles/): A few original interview-style problem-solving questions or puzzles by Jonty Ali.
+- [Art](https://jontyali.com/art/): Jonty Ali's art.
+- [Writeups](https://jontyali.com/writeups/): Jonty Ali's writeups.
+- [Log](https://jontyali.com/log/): Jonty Ali's log.
+- [Contact](https://jontyali.com/contact/): Contact Jonty Ali.
+- [UK's 2026 Solar Eclipse & the Pinhole Effect](https://jontyali.com/writeups/eclipse/): Jonty Ali's notes and anecdotes on the solar eclipse.
+- [Time Series and Systematic Trading](https://jontyali.com/writeups/imperial/): Jonty Ali's notes on two Imperial summer-school modules: modern time series analysis and systematic trading, with key equations and some interactive figures.
 
 ## Projects
 
-- [N-Body Gravity Simulator](https://jontyali.com/projects/nbody/): real-time gravity simulation of thousands of bodies on the GPU (WebGL2, GLSL). It runs in the background across this site.
-- [Minecraft Mods](https://jontyali.com/projects/mcmods/): mods written in Java, with around 400k downloads of his own.
-- [Chess Platform and Engine](https://jontyali.com/projects/chess/): a chess platform and engine in C++, aiming for a bot around 1600 ELO.
-- [Into The Maze](https://jontyali.com/projects/itm/): a small indie game team with a friend, building a playable demo in Godot.
-- [Poker Platform and Bots](https://jontyali.com/projects/poker/): an idea-stage poker platform with bots.
-- [This website](https://jontyali.com/projects/site/): hand-built static site with no framework.
+- [N-Body Gravity Sim](https://jontyali.com/projects/nbody/): Jonty Ali's N-Body Gravity Simulator, a simple discrete-time simulation of bodies under Newtonian gravity. Remastered from an old project to run in the browser.
+- [Minecraft Mods](https://jontyali.com/projects/mcmods/): Jonty Ali's collection of Minecraft mods, written in Java and maintained for fun under the alias "Jomlom".
+- [Chess Platform & Engine](https://jontyali.com/projects/chess/): Jonty Ali's chess platform and engine, a WIP project used as a vessel to learn C++.
+- [Into The Maze](https://jontyali.com/projects/itm/): Into The Maze, the indie game Jonty Ali and a friend are building for fun in Godot. Progress is on and off, but a playable demo is planned.
+- [This Website](https://jontyali.com/projects/site/): Jonty Ali's personal site for showing off the things he makes.
+- [Puzzles](https://jontyali.com/projects/puzzles/): Another site by Jonty Ali, offering some original interview-style problem-solving questions or puzzles.
 
 ## Profiles
 
