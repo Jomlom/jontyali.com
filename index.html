@@ -98,10 +98,22 @@
   <section class="log-preview">
     <h2><a href="log/">Log</a></h2>
     <div class="log-preview-list" tabindex="0"></div>
+    <form class="chat-form" hidden>
+      <input name="message" maxlength="1000" placeholder="Message me" aria-label="Message me" autocomplete="off" required>
+      <button type="submit">Send</button>
+      <span class="chat-help" tabindex="0" aria-label="About this chat">
+        <span class="chat-help-icon"></span>
+        <span class="chat-help-pop" role="tooltip">
+          <span>This is a neat feature that lets you contact me super easily and works per-browser even if you refresh. Bear in mind this is experimental and for-fun, for anything important, <a href="contact/">emailing me</a> directly is best.</span>
+        </span>
+      </span>
+    </form>
+    <p class="chat-note" role="status" hidden></p>
   </section>
 </main>
 
 <script src="bg-stars.js"></script>
 <script src="log-preview.js"></script>
+<script src="log-chat.js"></script>
 </body>
 </html>
