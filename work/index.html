@@ -45,25 +45,150 @@
 
   <!-- styles -->
   <link rel="stylesheet" href="../style.css">
+  <style>
+    .work { width: 100%; max-width: 790px; margin: 0 auto; padding: 3rem 1.5rem 6rem; text-align: center; }
+    .wall { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); align-items: center; gap: 6rem 1.5rem; margin-top: 3rem; }
+    .wall > * { grid-column: 1 / -1; }
+    .wall > a { text-decoration: none; }
+    .wall img { display: block; max-width: 100%; margin: 0 auto; }
+    .sprite { image-rendering: pixelated; }
+    .name { display: block; margin-top: 0.8rem; font-size: 1.22rem; line-height: 1.35; }
+    .text { display: block; font-size: 1rem; color: var(--text-dim); }
+    .wall > a:hover .name, .wall > a:focus-visible .name, .wall > a:hover .more, .wall > a:focus-visible .more { color: var(--accent); }
+
+    /* mods */
+    .top { display: flex; justify-content: center; align-items: center; gap: 2rem; }
+    .wall .demo { max-width: 45%; max-height: 13rem; margin: 0; }
+    .figure, .unit { display: block; }
+    .figure { font-size: clamp(3.4rem, 11vw, 6.5rem); font-weight: 700; line-height: 1; letter-spacing: -0.04em; }
+    .unit { font-size: 1.3rem; color: var(--text-muted); }
+    .mods .name { margin-top: 1.4rem; font-size: 1.55rem; }
+    .mods .text { max-width: 32rem; margin: 0 auto; }
+
+    /* art */
+    .pictures { display: flex; justify-content: center; align-items: center; gap: 0.8rem; }
+    .wall .pictures img { margin: 0; }
+    .wall .physical img { height: 10.5rem; }
+    .digital img { flex: 1 1 0; min-width: 0; }
+    .wall .digital .wide { flex-grow: 2.07; }
+
+    .wall .hourglass { height: 10rem; }
+    .puzzles .name { font-size: 1.45rem; }
+    .puzzles .text { max-width: 17rem; margin: 0 auto; text-wrap: balance; }
+    .wall > .eclipse { justify-self: center; width: fit-content; max-width: 100%; }
+    .eclipse > span { width: 0; min-width: 100%; display: block; }
+    .wall .eclipse img { max-height: 20rem; }
+    .formula { display: block; white-space: nowrap; font-family: Georgia, serif; font-style: italic; font-size: clamp(1.4rem, 4.5vw, 2.2rem); }
+    .wall .nbody img { max-height: 6rem; }
+    .nbody .name { font-size: 1.1rem; }
+    .nbody .text { font-size: 0.92rem; }
+    .wall .chess img { width: 4.5rem; }
+
+    /* writeups */
+    .kind { display: block; margin-top: 0.8rem; font-size: 0.85rem; letter-spacing: 0.08em; text-transform: uppercase; color: var(--text-muted); }
+    .kind + .name { margin-top: 0.2rem; }
+    .end { white-space: nowrap; }
+    .more { margin-left: 0.25rem; color: var(--text); text-decoration: underline; text-underline-offset: 0.2em; }
+
+    @media (min-width: 641px) {
+      .wall > .mods { grid-column: 2 / 12; }
+      .wall > .physical { grid-area: 2 / 1 / 3 / 7; align-self: end; }
+      .wall > .digital { grid-area: 2 / 7 / 3 / 13; align-self: end; }
+      .wall > .puzzles { grid-area: 3 / 1 / 4 / 7; }
+      .wall > .eclipse { grid-area: 3 / 7 / 4 / 13; }
+      .wall > .imperial { grid-area: 4 / 1 / 5 / 7; }
+      .wall > .itm { grid-area: 4 / 8 / 5 / 13; }
+      .wall > .nbody { grid-area: 5 / 2 / 6 / 6; }
+      .wall > .chess { grid-area: 5 / 8 / 6 / 12; }
+    }
+    @media (max-width: 640px) {
+      .wall { gap: 4.5rem 0; }
+      .pictures { gap: 0.4rem; }
+      .wall .physical img { height: 8.5rem; }
+    }
+  </style>
 </head>
 <body>
 
   <canvas id="bg-stars-canvas"></canvas>
 
-  <main class="page page-center">
-    <a class="panel-back" href="/">&larr; Jonty Ali</a>
-    <h1 class="panel-title">My work</h1>
-    <p class="panel-lead">placeholder page while I centralise my content... here are the links to the old separated pages:</p>
+  <main class="work">
+    <div class="panel-heading panel-heading-center">
+      <a class="panel-back" href="/" aria-label="Back to Jonty Ali">&larr;</a>
+      <h1 class="panel-title">My work</h1>
+    </div>
 
-    <div class="panel-box">
-      <a class="panel-row" href="/projects/"><span class="label">Projects</span></a>
-      <a class="panel-row" href="/puzzles/" target="_blank" rel="noopener"><span class="label">Puzzles</span><span class="meta"></span></a>
-      <a class="panel-row" href="/art/"><span class="label">Art</span></a>
-      <a class="panel-row" href="/writeups/"><span class="label">Writeups</span></a>
+    <div class="wall">
+      <a class="mods" href="https://modrinth.com/user/Jomlom" target="_blank" rel="noopener">
+        <span class="top">
+          <img class="demo" src="../projects/mcmods/gallery/2.gif" alt="">
+          <span><span class="figure">>400k</span><span class="unit">downloads</span></span>
+        </span>
+        <span class="name">Minecraft Mods</span>
+        <span class="text">A small collection of Minecraft mods I have released online and actively maintain, mainly for fun.</span>
+      </a>
+      <div class="physical">
+        <span class="pictures">
+          <img src="../images/art/oil-abstract_folds_circle.jpg" alt="">
+          <img src="../images/art/biro-mushroom.jpg" alt="">
+        </span>
+        <span class="name">Physical art</span>
+        <span class="text">Oil, biro, pencil, coloured pencil and ceramic.</span>
+      </div>
+      <div class="digital">
+        <span class="pictures">
+          <img class="sprite" src="../images/profile-pixel-transparent.gif" alt="">
+          <img class="sprite wide" src="../images/art/sprite-poker_fan.png" alt="">
+        </span>
+        <span class="name">Digital art</span>
+        <span class="text">Pixel art and photography.</span>
+      </div>
+      <a class="puzzles" href="/puzzles/" target="_blank" rel="noopener">
+        <img class="hourglass sprite" src="../images/art/sprite-puzzles_hourglass.png" alt="">
+        <span class="name">Puzzles</span>
+        <span class="text">A few original problem solving questions/puzzles I've written.</span>
+      </a>
+      <a class="eclipse" href="/writeups/eclipse/">
+        <img src="../writeups/eclipse/cloudy.png" alt="">
+        <span class="kind">Writeup · 4 min read</span>
+        <span class="name">UK's 2026 Solar Eclipse &amp; the Pinhole Effect</span>
+        <span class="text">Anecdotes and ramble about the UK solar eclipse.<span class="end"> <span class="more">Read &rarr;</span></span></span>
+      </a>
+      <a class="imperial" href="/writeups/imperial/">
+        <span class="formula">&gamma;(h) = Cov(X<sub>t+h</sub>, X<sub>t</sub>)</span>
+        <span class="kind">Writeup · 20 min read</span>
+        <span class="name">Time Series and Systematic Trading</span>
+        <span class="text">Two modules at Imperial College London's Summer School on Machine Learning, Applied Statistics, and Quantitative <span class="end">Finance. <span class="more">Read &rarr;</span></span></span>
+      </a>
+      <div class="itm">
+        <img src="../projects/itm/gallery/1.png" alt="">
+        <span class="name">Into The Maze</span>
+        <span class="text">An indie game dev organisation with me and a friend, actively developing a playable demo for a game in Godot.</span>
+      </div>
+      <a class="nbody" href="https://jomlom.github.io/N-Body-Gravity-Sim" target="_blank" rel="noopener">
+        <img src="../projects/nbody/gallery/1.png" alt="">
+        <span class="name">N-Body Gravity Simulator</span>
+        <span class="text">A real-time gravitational simulation of many bodies using Newtonian gravitation.</span>
+      </a>
+      <div class="chess">
+        <img class="sprite" src="../projects/chess/chess.png" alt="">
+        <span class="name">Chess Platform &amp; Engine</span>
+        <span class="text">A chess platform and engine written in C++, where I build bots of increasing difficulty while teaching myself the language (and chess).</span>
+      </div>
     </div>
   </main>
 
   <script src="../bg-stars.js"></script>
+  <script>
+    // live modrinth total (with fallback)
+    fetch('https://api.modrinth.com/v2/user/Jomlom/projects')
+      .then(response => response.ok ? response.json() : Promise.reject())
+      .then(projects => {
+        const total = projects.reduce((sum, project) => sum + project.downloads, 0)
+        if (total >= 1000) document.querySelector('.figure').textContent = Math.floor(total / 1000) + 'k'
+      })
+      .catch(() => {})
+  </script>
 
 </body>
 </html>
