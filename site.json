@@ -40,6 +40,7 @@
       }
     },
     "/projects/": {
+      "sitemap": false,
       "title": "Projects | Jonty Ali",
       "description": "Jonty Ali's projects.",
       "llms": {
@@ -54,6 +55,7 @@
       }
     },
     "/art/": {
+      "sitemap": false,
       "title": "Art | Jonty Ali",
       "description": "Jonty Ali's art.",
       "llms": {
@@ -61,6 +63,7 @@
       }
     },
     "/writeups/": {
+      "sitemap": false,
       "title": "Writeups | Jonty Ali",
       "description": "Jonty Ali's writeups.",
       "llms": {
@@ -82,6 +85,7 @@
       }
     },
     "/projects/nbody/": {
+      "sitemap": false,
       "title": "N-Body Gravity Sim | Jonty Ali",
       "description": "Jonty Ali's N-Body Gravity Simulator, a simple discrete-time simulation of bodies under Newtonian gravity. Remastered from an old project to run in the browser.",
       "llms": {
@@ -89,6 +93,7 @@
       }
     },
     "/projects/mcmods/": {
+      "sitemap": false,
       "title": "Minecraft Mods | Jonty Ali",
       "description": "Jonty Ali's collection of Minecraft mods, written in Java and maintained for fun under the alias \"Jomlom\".",
       "llms": {
@@ -96,6 +101,7 @@
       }
     },
     "/projects/chess/": {
+      "sitemap": false,
       "title": "Chess Platform & Engine | Jonty Ali",
       "description": "Jonty Ali's chess platform and engine, a WIP project used as a vessel to learn C++.",
       "llms": {
@@ -103,6 +109,7 @@
       }
     },
     "/projects/itm/": {
+      "sitemap": false,
       "title": "Into The Maze | Jonty Ali",
       "description": "Into The Maze, the indie game Jonty Ali and a friend are building for fun in Godot. Progress is on and off, but a playable demo is planned.",
       "llms": {
@@ -110,6 +117,7 @@
       }
     },
     "/projects/site/": {
+      "sitemap": false,
       "title": "This Website | Jonty Ali",
       "description": "Jonty Ali's personal site for showing off the things he makes.",
       "llms": {
@@ -117,6 +125,7 @@
       }
     },
     "/projects/puzzles/": {
+      "sitemap": false,
       "title": "Puzzles | Jonty Ali",
       "description": "Another site by Jonty Ali, offering some original interview-style problem-solving questions or puzzles.",
       "llms": {

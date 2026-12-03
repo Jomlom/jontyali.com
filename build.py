@@ -98,6 +98,8 @@ for file in sorted(glob.glob('**/*.html', recursive=True)):
 dates = dict(re.findall(r'<loc>(.*?)</loc>\s*<lastmod>(.*?)</lastmod>', read('sitemap.xml')[0]))
 urls = []
 for path in pages:
+    if pages[path].get('sitemap') is False:
+        continue
     url = site['url'] + path
     date = f'    <lastmod>{dates[url]}</lastmod>\n' if url in dates else ''
     urls.append(f'  <url>\n    <loc>{url}</loc>\n{date}  </url>\n')
